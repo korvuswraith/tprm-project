@@ -1,0 +1,36 @@
+# Generated Lambda packages
+build/
+*.zip
+
+# Terraform local state and provider cache
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/*.tfvars
+terraform/crash.log
+terraform/crash.*.log
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local command outputs and transient files
+response.json
+*.log
+requirements.txt
+
+# Superseded policy draft; the app uses risk_rules.json.
+policy/risk_rules.yaml
+
+# Local screenshots may contain account IDs, assessment refs, or environment details.
+artifacts/
+
+# Demo-only material not intended for public repo
+docs/demo-script.md
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/

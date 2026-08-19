@@ -1,0 +1,9 @@
+{
+  "vendor_name": "DevPilot AI",
+  "business_purpose": "AI coding assistant",
+  "ai_enabled": true,
+  "production_access": true,
+  "sensitive_data": true,
+  "source_code_access": true,
+  "external_api": false
+}

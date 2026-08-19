@@ -1,0 +1,34 @@
+{
+  "risk_factors": {
+    "production_access": {
+      "score": 30,
+      "driver": "Production access",
+      "required_reviews": ["security", "architecture"],
+      "required_evidence": ["soc2_type_ii", "penetration_test"]
+    },
+    "sensitive_data": {
+      "score": 25,
+      "driver": "Sensitive data processing",
+      "required_reviews": ["security", "privacy"],
+      "required_evidence": ["data_retention_policy", "subprocessor_list"]
+    },
+    "source_code_access": {
+      "score": 20,
+      "driver": "Source code access",
+      "required_reviews": ["security"],
+      "required_evidence": ["secure_development_policy"]
+    },
+    "ai_enabled": {
+      "score": 15,
+      "driver": "AI capability",
+      "required_reviews": ["security", "ai_governance"],
+      "required_evidence": ["ai_data_usage_statement", "subprocessor_list"]
+    },
+    "external_api": {
+      "score": 10,
+      "driver": "External API integration",
+      "required_reviews": ["security", "architecture"],
+      "required_evidence": ["api_security_documentation"]
+    }
+  }
+}

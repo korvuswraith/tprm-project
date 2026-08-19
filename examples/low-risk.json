@@ -1,0 +1,9 @@
+{
+  "vendor_name": "Office Snacks Co",
+  "business_purpose": "Snack delivery for office kitchen",
+  "ai_enabled": false,
+  "production_access": false,
+  "sensitive_data": false,
+  "source_code_access": false,
+  "external_api": false
+}
